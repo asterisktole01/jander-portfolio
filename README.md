@@ -14,7 +14,7 @@ I build end-to-end data pipelines and machine learning models that turn raw data
 * Built an interactive Power BI dashboard tracking revenue, basket size, and regional KPIs.
 * **Impact:** Identified a 12% stockout reduction opportunity through demand pattern analysis.
 
-[Retail Sales Repository](https://github.com/your-username/retail-sales-repo) 
+[Retail Sales Repository](https://github.com/asterisktole01/Customer-Segmentation-Retail-Case-Study) 
 
 ![Overview Dashboard](/media/dashboard_overview.png)
 *Overview Dashboard*
