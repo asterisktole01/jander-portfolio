@@ -1,6 +1,6 @@
 # Hi, I'm Jander Baranda
 
-**Analytics Engineer | Python • SQL • Power BI • Databricks**
+**Full Stack Data Analyst**
 
 I build end-to-end data pipelines and machine learning models that turn raw data into actionable business insights.
 
@@ -16,7 +16,7 @@ I build end-to-end data pipelines and machine learning models that turn raw data
 
 [Retail Sales Repository](https://github.com/your-username/retail-sales-repo) 
 
-![Overview Dashboard](/media/dashboard_oveview.png)
+![Overview Dashboard](/media/dashboard_overview.png)
 *Overview Dashboard*
 
 **Stack:** Databricks, Power BI
@@ -38,9 +38,9 @@ I build end-to-end data pipelines and machine learning models that turn raw data
 * Developed a custom Python scraper to extract 30K+ bank foreclosure listings and modeled a 35% Debt-to-Income (DTI) affordability cap.
 * **Impact:** Revealed severe affordability gaps in Metro Manila (57–78% over standard DTI caps) compared to emerging markets like Rizal and Cavite, highlighting property price tiers—not just regional income—as the primary driver of foreclosure
 
-[Foreclosure Repository] (https://github.com/asterisktole01/azure_housing_analytics)
+[Foreclosure Repository](https://github.com/asterisktole01/azure_housing_analytics)
 
-![Foreclosure Dashboard] (/media/foreclosure_dashboard.gif)
-
+![Foreclosure Dashboard](media/preview_foreclosuer.png)
+*Foreclosure Properties Dashboard Preview*
 **Stack:** Azure Data Factory, Azure Databricks, PowerBI
 
