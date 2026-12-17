@@ -23,13 +23,16 @@ I build production-ready machine learning models, scalable data pipelines, and d
 
 ---
 
-### [Telco Customer Churn Prediction](https://github.com/asterisktole01/Predictive-Customer-Churn)
-#### Focus: Classification & Retention Modeling
-- Built an XGBoost classifier (**AUC-ROC 0.87**) to predict customer churn across 7,000+ telecom subscribers.
-- Engineered behavioral and tenure features that isolated primary churn drivers (contract type, tenure) to guide targeted retention campaigns.
-- **Impact:** Actionable retention recommendations projected to reduce churn by **15%**.
-- **Stack:** Python, XGBoost, Jupyter Notebook, MLflow, Docker, Gradio  
-- **Artifact:** [View Telco Churn Notebook](https://github.com/asterisktole01/Predictive-Customer-Churn/blob/main/notebook/Predictive%20Customer%20Churn%20Classifier.ipynb)
+### [Home Credit Risk Scorecard](https://github.com/asterisktole01/home-credit-risk-scorecard)
+#### Focus: Credit Risk Modeling & Explainable Scoring
+- End-to-end credit default scorecard across **307,000+ loan applications** and 7 auxiliary credit/payment history tables, comparing a **Monotonic WoE Logistic Scorecard** against a **Calibrated LightGBM** challenger.
+- Bronze → Silver → Gold pipeline with explicit `"No history"` handling for thin-file applicants, PDO credit score scaling (600 base / 20 PDO), and post-hoc fairness auditing (`AIR ≥ 0.80`).
+- **Impact:** Delivers transparent, auditable credit scores, risk tiers (*Auto-approve / Refer / Decline*), and top reason codes through a containerized web app.
+- **Stack:** Python, DuckDB, Parquet, Scikit-Learn, LightGBM, MLflow, FastAPI, Gradio, Docker
+- **Artifact:** [View Master Pipeline Notebook](https://github.com/asterisktole01/home-credit-risk-scorecard/blob/main/notebooks/master_pipeline.ipynb)
+
+![Credit Risk App](/media/credit_risk_web_tab1.png)
+*Credit risk web application with uploaded application file*
 
 ---
 
