@@ -52,12 +52,20 @@ I build production-ready machine learning models, scalable data pipelines, and d
 
 ## Analytics & Business Intelligence
 
-### [Retail Sales & Inventory Case Study](https://github.com/asterisktole01/Customer-Segmentation-Retail-Case-Study)
-#### Focus: Analytical Engineering & BI Reporting
-- Analyzed 1M+ retail transactions in Databricks to uncover seasonal demand patterns, customer segments, and top-performing SKUs.
-- Designed an interactive Power BI dashboard tracking revenue, average basket size, and regional KPIs for business stakeholders.
-- **Impact:** Identified a **12% stockout reduction opportunity** through demand pattern analysis.
-- **Stack:** Databricks, SQL, Power BI
+### [Retail Sales & Customer Segmentation Case Study](https://github.com/asterisktole01/Customer-Segmentation-Retail-Case-Study)
+#### Focus: Analytical Engineering, RFM Segmentation & BI Reporting
+- Engineered a Databricks Medallion (Bronze → Silver → Gold) pipeline across **250K+ retail baskets** and **2,500 households** (*dunnhumby: The Complete Journey*) with reconciled DAX KPIs.
+- Designed a **4-page interactive Power BI executive dashboard** (Figma-prototyped UI) covering Executive Overview, RFM Retention & Win-Back, Store Fairness & Category Mix, and Promotion & Coupon ROI.
+- **Stack:** Databricks, SQL, Power BI (DAX, Star Schema), Figma
 
-![Overview Dashboard](/media/dashboard_overview.png)
-*Overview Dashboard*
+![Executive Overview Dashboard](/media/bi-overview.png)
+*Page 1 — Executive Overview: Matched YoY revenue (+6.5%), Price Realization (84.21%), and Store/Department exception tracking*
+
+![Customers & RFM Action Center](/media/bi-customers.png)
+*Page 2 — Customers & RFM Action Center: Segment retention, recency, demographic basket lift, and At-Risk win-back target list*
+
+![Sales, Store Fairness & Category Mix](/media/bi-sales.png)
+*Page 3 — Sales, Store Fairness & Category Mix: Department-to-commodity drilldown, store performance quadrant, and hourly traffic*
+
+![Promotions & Discount ROI](/media/promotions.png)
+*Page 4 — Promotions & Discount ROI: Coupon vs. no-coupon line lift, retail vs. manufacturer discount erosion, and commodity sensitivity matrix*
