@@ -6,6 +6,20 @@ I build production-ready machine learning models, scalable data pipelines, and d
 
 ---
 
+## Agentic AI & Automation
+
+### [Automated Corporate Researcher — DEF 14A Compensation Analyzer](https://github.com/asterisktole01/ai-corporate-researcher)
+#### Focus: Structured LLM Extraction, Verification Engineering & Financial Automation
+- Built a hybrid deterministic + LLM pipeline that ingests public **SEC EDGAR `DEF 14A` / `DEF 14A/A`** proxy statements, normalizes complex HTML Summary Compensation Tables, links footnotes, and extracts executive compensation via strict **Pydantic v2** schemas (**Google Gemini** primary with automatic **OpenAI** failover).
+- Eliminated blind LLM trust with a pure-Python `Decimal` verification engine enforcing horizontal row-sum invariants, cross-table **iXBRL Pay-vs-Performance** reconciliation, unit-scaling sanity checks, and `VERIFIED` / `NEEDS_REVIEW` / `FAILED` confidence routing.
+- **Impact:** Automates repetitive proxy-season data collection and verification through a containerized **FastAPI + Streamlit** web app that exports a formula-driven, audit-ready multi-tab **Excel workbook (`.xlsx`)**.
+- **Stack:** Python 3.13, FastAPI, Streamlit, Pydantic v2, Google Gemini API, OpenAI API, BeautifulSoup/lxml, SQLModel (SQLite/PostgreSQL), openpyxl, Docker
+
+![AI Corporate Researcher DEF 14A Analyzer](/media/analyzed_def14a.png)
+*DEF 14A compensation extraction, verification flags, and audit-ready Excel export interface*
+
+---
+
 ## Data Science & Machine Learning
 
 ### [Luzon Grid Electricity Demand Forecasting](https://github.com/asterisktole01/luzon-grid-electricity-forecast)
